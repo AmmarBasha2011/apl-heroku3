@@ -1,20 +1,20 @@
 {
-  "name": "heroku3",
-  "package": "heroku3",
-  "version": "1.0.0",
-  "title": "مكتبة heroku3 — مكتبة heroku3 للغة APL للغة APL",
-  "description": "مكتبة heroku3 للغة APL. كلمات عربية للغة APL تلف حزمة heroku3.",
-  "entry": "heroku3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "heroku3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "heroku3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-heroku3"
+ "name": "heroku3",
+ "package": "heroku3",
+ "version": "1.0.0",
+ "title": "مكتبة heroku3 للغة APL",
+ "description": "مكتبة heroku3 للغة APL. كلمات عربية للغة APL تلف حزمة heroku3.",
+ "entry": "heroku3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "heroku3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "heroku3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-heroku3"
 }
